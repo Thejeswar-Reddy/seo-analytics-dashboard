@@ -1,0 +1,42 @@
+test_by_page_and_query_sorted_by_clicks (tests.test_analytics.AnalyticsTests.test_by_page_and_query_sorted_by_clicks) ... ok
+test_daily_and_monthly (tests.test_analytics.AnalyticsTests.test_daily_and_monthly) ... ok
+test_date_filter (tests.test_analytics.AnalyticsTests.test_date_filter) ... ok
+test_declining_pages (tests.test_analytics.AnalyticsTests.test_declining_pages) ... ok
+test_empty_filter_gives_zeros (tests.test_analytics.AnalyticsTests.test_empty_filter_gives_zeros) ... ok
+test_filtered_rows_include_ctr (tests.test_analytics.AnalyticsTests.test_filtered_rows_include_ctr) ... ok
+test_kpis_use_totals (tests.test_analytics.AnalyticsTests.test_kpis_use_totals) ... ok
+test_low_ctr_rule (tests.test_analytics.AnalyticsTests.test_low_ctr_rule) ... ok
+test_page_and_query_filters (tests.test_analytics.AnalyticsTests.test_page_and_query_filters) ... ok
+test_previous_period (tests.test_analytics.AnalyticsTests.test_previous_period) ... ok
+test_sql_injection_text_is_harmless (tests.test_analytics.AnalyticsTests.test_sql_injection_text_is_harmless) ... ok
+test_striking_distance (tests.test_analytics.AnalyticsTests.test_striking_distance) ... ok
+test_empty_state_then_sample_data (tests.test_app_smoke.AppSmokeTest.test_empty_state_then_sample_data) ... 2026-12-11 10:52:07.685 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_all_rows_invalid (tests.test_data_processor.CleaningTests.test_all_rows_invalid) ... ok
+test_column_aliases (tests.test_data_processor.CleaningTests.test_column_aliases) ... ok
+test_ctr_mismatch_detected (tests.test_data_processor.CleaningTests.test_ctr_mismatch_detected) ... ok
+test_duplicates_merged_with_weighted_position (tests.test_data_processor.CleaningTests.test_duplicates_merged_with_weighted_position) ... ok
+test_empty_and_header_only_files (tests.test_data_processor.CleaningTests.test_empty_and_header_only_files) ... ok
+test_messy_file_report (tests.test_data_processor.CleaningTests.test_messy_file_report) ... ok
+test_missing_position_stays_null (tests.test_data_processor.CleaningTests.test_missing_position_stays_null) ... ok
+test_missing_required_column (tests.test_data_processor.CleaningTests.test_missing_required_column) ... ok
+test_needs_query_or_page (tests.test_data_processor.CleaningTests.test_needs_query_or_page) ... ok
+test_page_only_file_gets_placeholder_query (tests.test_data_processor.CleaningTests.test_page_only_file_gets_placeholder_query) ... ok
+test_thousands_separator_parsed (tests.test_data_processor.CleaningTests.test_thousands_separator_parsed) ... ok
+test_ctr_is_clicks_divided_by_impressions (tests.test_data_processor.CtrTests.test_ctr_is_clicks_divided_by_impressions) ... ok
+test_ctr_vectorised (tests.test_data_processor.CtrTests.test_ctr_vectorised) ... ok
+test_ctr_zero_impressions_is_zero (tests.test_data_processor.CtrTests.test_ctr_zero_impressions_is_zero) ... ok
+test_parse_ctr_percent_and_fraction (tests.test_data_processor.CtrTests.test_parse_ctr_percent_and_fraction) ... ok
+test_datasets_are_separate_and_deletable (tests.test_database.DatabaseTests.test_datasets_are_separate_and_deletable) ... ok
+test_empty_name_rejected (tests.test_database.DatabaseTests.test_empty_name_rejected) ... ok
+test_insert_and_retrieve (tests.test_database.DatabaseTests.test_insert_and_retrieve) ... ok
+test_null_position_is_stored_as_null (tests.test_database.DatabaseTests.test_null_position_is_stored_as_null) ... ok
+test_repeated_import_creates_no_duplicates (tests.test_database.DatabaseTests.test_repeated_import_creates_no_duplicates) ... ok
+test_same_dataset_name_returns_same_id (tests.test_database.DatabaseTests.test_same_dataset_name_returns_same_id) ... ok
+test_sample_and_real_names_cannot_mix (tests.test_database.DatabaseTests.test_sample_and_real_names_cannot_mix) ... ok
+test_tables_created (tests.test_database.DatabaseTests.test_tables_created) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.870s
+
+OK

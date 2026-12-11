@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+.vscode/
+.idea/
+.DS_Store
+# local database with imported data (may contain private Search Console data)
+data/*.db
+*.db
